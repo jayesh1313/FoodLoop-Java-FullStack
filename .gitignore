@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.sql.gz
+*.dump
+*.backup
+/target/
+*.log
+.idea/
+.vscode/
